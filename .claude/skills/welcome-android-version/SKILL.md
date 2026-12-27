@@ -28,6 +28,7 @@ Assuming we want to welcome a new Android version (e.g. `N`) on a development (`
     - Update the `local_manifests/rova.xml` file according to the target branch.
     - Since it's a development branch, the line containing the dev-branch instability note (plus its extra blank line) should be preserved in the `README.md` file.
 7. Wait for the user to review the changes and commit using the message appropriate for the target branch.
+8. Since it's a development branch, propose the user to also update the `ContainerizedAndroidBuilder` dependency git submodule, which contains changes required to build the target Android version.
 
 ## What the commit message must look like depending on the branch
 
